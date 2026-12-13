@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'none'; form-action 'none'">
+<title>フォニックス｜英語のつづりと音のきまりを、読み上げつきで。アルファベットの音・短母音・サイレントe・2文字の音・r のつく母音、文字をつないで読む練習と聞き分けクイズ</title>
+<meta name="description" content="26文字の「名前」と「音」（a は エイ と ア）、短い母音（cat/bed/pig/hot/cup）、サイレントe（cap→cape）、2文字で1つの音（sh・ch・th・ph・wh・ck・ng）、母音のチーム（ai・ay・ee・ea・oa・ow・oo・ou）、r のつく母音（ar・er・ir・or・ur）を、例の単語と絵文字・読み上げで。「つなげて読む」は文字カードを選んで単語を作り、ゆっくり→ふつうの速さで読み上げ。「聞き分け」は聞いた単語のつづりを選ぶクイズと、日本人が苦手な組（L/R・B/V・S/TH・ship/sheep など）。中学英語の初めての読み・書きの土台づくりに。">
+<meta name="theme-color" content="#db2777">
+<meta property="og:title" content="フォニックス｜英語のつづりと音のきまりを、読み上げつきで。アルファベットの音・短母音・サイレントe・2文字の音・r のつく母音、文字をつないで読む練習と聞き分けクイズ">
+<meta property="og:type" content="website">
+<meta property="og:description" content="26文字の「名前」と「音」（a は エイ と ア）、短い母音（cat/bed/pig/hot/cup）、サイレントe（cap→cape）、2文字で1つの音（sh・ch・th・ph・wh・ck・ng）、母音のチーム（ai・ay・ee・ea・oa・ow・oo・ou）、r のつく母音（ar・er・ir・or・ur）を、例の単語と絵文字・読み上げで。「つなげて読む」は文字カードを選んで単語を作り、ゆっくり→ふつうの速さで読み上げ。「聞き分け」は聞いた単語のつづりを選ぶクイズと、日本人が苦手な組（L/R・B/V・S/TH・ship/sheep など）。中学英語の初めての読み・書きの土台づくりに。">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="フォニックス">
+<style id="pagecss">@page{size:A4 portrait;margin:10mm}</style>
+<style>
+:root{--a:#db2777}
+:root{
+  --bg:#f4f6f8; --card:#fff; --text:#1f2a30; --muted:#67757d; --line:#e0e6ea; --line2:#bccad2;
+  --a3:color-mix(in srgb,var(--a) 13%,#fff); --a2:color-mix(in srgb,var(--a) 78%,#000);
+  --r:#e0453a; --b:#2f6fd6; --o:#f08a24; --g:#22a06b;
+  --shadow:0 6px 24px rgba(20,40,60,.08); --rad:18px;
+  --font:ui-rounded,"Hiragino Maru Gothic ProN","Hiragino Sans","Zen Maru Gothic","Yu Gothic UI","Meiryo",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1417;--card:#181f23;--text:#e5ecef;--muted:#98a6ad;--line:#2a3439;--line2:#45535a;
+    --a3:color-mix(in srgb,var(--a) 22%,#181f23);--a2:color-mix(in srgb,var(--a) 60%,#fff);--shadow:0 6px 24px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.55}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.hide{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding:10px 14px calc(60px + env(safe-area-inset-bottom))}
+header.top{display:flex;align-items:center;gap:10px;padding:6px 2px 10px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:21px;cursor:pointer}
+.logo .ic{width:40px;height:40px;border-radius:12px;background:var(--a);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:900;flex:none;font-family:"Hiragino Sans",sans-serif}
+.logo small{display:block;font-size:11.5px;color:var(--muted);font-weight:700}
+.hdr-r{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav.tabs{display:flex;gap:6px;margin:0 0 14px;overflow-x:auto;padding-bottom:2px}
+nav.tabs button{flex:none;padding:9px 15px;border-radius:999px;font-weight:800;background:var(--card);border:2px solid var(--line);color:var(--muted)}
+nav.tabs button.on{background:var(--a);border-color:var(--a);color:#fff}
+.card{background:var(--card);border-radius:var(--rad);box-shadow:var(--shadow);padding:16px 18px;margin:0 0 14px;border:1px solid var(--line)}
+.card h2{font-size:17px;margin:0 0 10px;display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap}
+.card h2 .sub{font-size:12.5px;color:var(--muted);font-weight:700}
+.card h2 .r{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.card h3{font-size:15px;margin:14px 0 6px}
+.muted{color:var(--muted)}.small{font-size:13px}.b{font-weight:800}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.lbl{font-weight:800;font-size:13.5px;margin:14px 0 6px}
+.lbl:first-child{margin-top:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 16px;border-radius:999px;font-weight:800;background:var(--a3);color:var(--a2);white-space:nowrap;transition:transform .12s}
+.btn:active{transform:scale(.96)}
+.btn.main{background:var(--a);color:#fff;box-shadow:0 8px 20px color-mix(in srgb,var(--a) 30%,transparent)}
+.btn.ghost{background:transparent;border:2px solid var(--line);color:var(--text)}
+.btn.sm{padding:6px 12px;font-size:13.5px}
+.btn.warn{background:var(--r);color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:5px 12px;border-radius:999px;background:var(--bg);font-size:14px;font-weight:800;border:2px solid var(--line);white-space:nowrap}
+.chip.on{background:var(--a);border-color:var(--a);color:#fff}
+.chip.sm{padding:3px 9px;font-size:12.5px}
+.seg{display:inline-flex;background:var(--bg);border-radius:12px;padding:3px;gap:2px;flex-wrap:wrap;border:1px solid var(--line)}
+.seg button{padding:6px 11px;border-radius:9px;font-weight:800;font-size:13.5px;color:var(--muted)}
+.seg button.on{background:var(--card);color:var(--a2);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.inp{border:2px solid var(--line);border-radius:11px;padding:7px 10px;background:var(--card);min-width:0}
+.inp:focus{outline:none;border-color:var(--a)}
+.w100{width:100%}.w4{width:4.5em}.w6{width:6.5em}.w9{width:9.5em}.w12{width:13em}.w16{width:17em}
+input[type=date].inp{width:10.2em;padding:6px 6px}
+input[type=time].inp{width:7em;padding:6px 6px}
+textarea.inp{width:100%;min-height:110px;resize:vertical;line-height:1.6}
+.fld{display:block;margin:0 0 10px}
+.fld>span{display:block;font-weight:800;font-size:13px;margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 14px}
+.ck{display:inline-flex;align-items:center;gap:5px;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
+.ck input{width:18px;height:18px;accent-color:var(--a)}
+.xbtn{width:30px;height:30px;border-radius:50%;color:var(--muted);font-weight:900;flex:none}
+.xbtn:hover{background:#ffe3e7;color:var(--r)}
+.note{background:var(--a3);border-radius:14px;padding:10px 14px;font-size:14px;font-weight:700;margin:0 0 12px}
+.warnbox{background:#fff3e0;color:#8a4b00;border-radius:14px;padding:10px 14px;font-size:14px;font-weight:700;margin:0 0 12px}
+@media (prefers-color-scheme:dark){.warnbox{background:#3a2a12;color:#ffcf8a}}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;border-radius:6px;padding:1px 6px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.badge.on{background:var(--a3);color:var(--a2);border-color:transparent}
+.tblw{overflow-x:auto;border-radius:12px;border:1px solid var(--line)}
+table.t{border-collapse:collapse;width:100%;background:var(--card)}
+.t th,.t td{border:1px solid var(--line);padding:5px 8px;font-size:14px;vertical-align:middle}
+.t th{background:var(--bg);font-size:13px;text-align:left}
+.t td.n,.t th.n{text-align:center}
+.t input.inp{padding:4px 6px;border-radius:8px}
+.empty{padding:28px 10px;text-align:center;color:var(--muted);font-weight:700}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 14px}
+.stat>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.stat b{display:block;font-size:24px;line-height:1.2}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:800}
+footer{margin-top:20px;text-align:center}
+dialog{border:0;border-radius:20px;padding:0;max-width:min(640px,94vw);width:100%;background:var(--card);color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(10,20,30,.45)}
+.dlg-h{padding:14px 18px;font-weight:900;font-size:17px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.dlg-b{padding:14px 18px;max-height:70vh;overflow:auto}
+.dlg-f{padding:12px 18px;border-top:1px solid var(--line);display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,120px);background:#1f2a30;color:#fff;padding:10px 18px;border-radius:999px;font-weight:800;transition:transform .25s;z-index:99;display:flex;gap:10px;align-items:center;max-width:92vw}
+#toast.on{transform:translate(-50%,0)}
+#toast button{color:#9ee7ff;font-weight:900}
+#print{display:none}
+@media print{
+  body{background:#fff}
+  .wrap,dialog,#toast{display:none!important}
+  #print{display:block;color:#000;font-family:"Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
+}
+@media (max-width:560px){.card{padding:14px 12px}.logo{font-size:19px}}
+
+/* ===== このアプリ ===== */
+.alpha{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.alpha button{display:flex;flex-direction:column;align-items:center;padding:8px 4px;border-radius:12px;background:#fff;border:2px solid var(--line)}
+.alpha .L{font-size:34px;font-weight:900;line-height:1}
+.alpha .s{font-size:12px;color:#64748b}
+.rule{background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px}
+.rule h3{margin:0 0 6px;display:flex;align-items:center;gap:8px}
+.rule .pat{font-size:30px;font-weight:900;color:var(--a);font-family:ui-monospace,Menlo,monospace}
+.words{display:flex;flex-wrap:wrap;gap:6px}
+.words button{font-size:18px;padding:6px 12px;border-radius:999px;background:#fdf2f8;border:1px solid #fbcfe8}
+.words button b{color:var(--a)}
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.build{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.col{display:flex;flex-direction:column;gap:4px;align-items:center}
+.col button{width:66px;height:46px;font-size:22px;font-weight:800;border-radius:10px}
+.col button.on{background:var(--a);color:#fff;border-color:var(--a)}
+.made{font-size:56px;font-weight:900;text-align:center;letter-spacing:4px;font-family:ui-monospace,Menlo,monospace}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.opts button{font-size:24px;padding:12px;font-weight:800}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo" id="logo"><div class="ic">ph</div><div>フォニックス<small>英語の音とつづり</small></div></div>
+    <div class="hdr-r" id="hdrR"></div>
+  </header>
+  <nav class="tabs" id="tabs"></nav>
+  <main id="main"></main>
+  <footer class="small muted">データはこの端末（ブラウザ）の中だけに保存され、どこにも送信されません。ときどき「バックアップ」から書き出しを。</footer>
+</div>
+<div id="print"></div>
+<dialog id="dlg"></dialog>
+<div id="toast"><span id="toastMsg"></span><button id="toastBtn" class="hide"></button></div>
+<script>
+'use strict';
+/* ===== 共通の道具（_app-shell/base.js から入れたもの） ===== */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3);
+const clone=o=>JSON.parse(JSON.stringify(o));
+const sum=a=>a.reduce((x,y)=>x+(+y||0),0);
+const pad2=n=>String(n).padStart(2,'0');
+const WD='日月火水木金土';
+const ymd=d=>`${d.getFullYear()}-${pad2(d.getMonth()+1)}-${pad2(d.getDate())}`;
+const parseD=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
+const jpD=s=>{if(!s)return '';const d=parseD(s);return `${d.getMonth()+1}/${d.getDate()}(${WD[d.getDay()]})`};
+let toastT;
+function toast(msg,btn,fn){const t=$('#toast');$('#toastMsg').textContent=msg;const b=$('#toastBtn');
+  if(btn){b.textContent=btn;b.classList.remove('hide');b.onclick=()=>{t.classList.remove('on');fn&&fn()}}else b.classList.add('hide');
+  t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),btn?6000:2200)}
+function download(name,text,type='application/json'){const blob=text instanceof Blob?text:new Blob([text],{type:type+';charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+function csvCell(v){v=String(v??'');return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}
+function downloadCSV(name,rows){download(name,'﻿'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv')}
+function pickFile(accept){return new Promise(res=>{const i=document.createElement('input');i.type='file';i.accept=accept||'';
+  i.onchange=()=>{const f=i.files[0];if(!f)return res(null);const r=new FileReader();r.onload=()=>res({name:f.name,text:r.result});r.readAsText(f)};i.click()})}
+/* ダイアログ：html を出して、ボタンの data-v を返す */
+function dialogOpen(title,body,buttons=[['閉じる','ghost','close']],onOpen){
+  return new Promise(res=>{const d=$('#dlg');
+    d.innerHTML=`<div class="dlg-h">${title}</div><div class="dlg-b">${body}</div><div class="dlg-f">${buttons.map(([t,c,v])=>`<button class="btn ${c}" data-v="${v}">${t}</button>`).join('')}</div>`;
+    d.onclick=e=>{const b=e.target.closest('[data-v]');if(b&&b.parentElement.classList.contains('dlg-f')){const bi=[...b.parentElement.children].indexOf(b);const v=buttons[bi]&&buttons[bi][2]!==undefined?buttons[bi][2]:b.dataset.v;const data={};$$('[name]',d).forEach(el=>data[el.name]=el.type==='checkbox'?el.checked:el.value);d.close();res({v,data})}};
+    d.oncancel=()=>res({v:'close',data:{}});
+    d.showModal();onOpen&&onOpen(d)})}
+async function confirmBox(msg,ok='OK',cls='main'){const r=await dialogOpen('確認',`<div style="white-space:pre-wrap;font-weight:700">${esc(msg)}</div>`,[['やめる','ghost','no'],[ok,cls,'yes']]);return r.v==='yes'}
+/* 印刷：#print に html を入れて印刷 */
+function printHTML(html,page='A4 portrait',margin='10mm'){
+  $('#print').innerHTML=html;let st=$('#pagecss');if(!st){st=document.createElement('style');st.id='pagecss';document.head.appendChild(st)}
+  st.textContent=`@page{size:${page};margin:${margin}}`;setTimeout(()=>window.print(),80)}
+/* 名簿の貼り付けを1行1人に（番号・タブ・カンマ区切りでもOK） */
+function parseRoster(text){return String(text||'').split(/\r?\n/).map(l=>l.trim()).filter(Boolean).map((l,i)=>{
+  const cells=l.split(/\t|,|，/).map(s=>s.trim()).filter(Boolean);let no='',name=cells[0]||'';
+  if(cells.length>=2&&/^\d+$/.test(cells[0])){no=cells[0];name=cells[1]}else{const m=l.match(/^(\d+)[\s.．、:：]+(.+)$/);if(m){no=m[1];name=m[2].trim()}}
+  return {no:no||String(i+1),name}}).filter(r=>r.name)}
+function registerSW(){if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{})}
+
+/* ===== このアプリ ===== */
+const KEY='phonics.v1';
+const LET=[['a','ア','apple','🍎'],['b','ブッ','bag','👜'],['c','クッ','cat','🐱'],['d','ドゥッ','dog','🐶'],['e','エ','egg','🥚'],['f','フッ','fish','🐟'],['g','グッ','goat','🐐'],['h','ハッ','hat','🎩'],['i','イ','igloo','🛖'],['j','ヂュッ','jam','🍓'],['k','クッ','king','👑'],['l','ル','lion','🦁'],['m','ム','moon','🌙'],['n','ヌ','nest','🪺'],['o','オ（ア）','octopus','🐙'],['p','プッ','pig','🐷'],['q','クゥ','queen','👸'],['r','ゥル','rabbit','🐰'],['s','スッ','sun','☀️'],['t','トゥッ','tiger','🐯'],['u','ア','umbrella','☂️'],['v','ヴッ','violin','🎻'],['w','ゥワ','window','🪟'],['x','クス','box','📦'],['y','ィヤ','yo-yo','🪀'],['z','ズッ','zebra','🦓']];
+// ルール：グループ, パターン, 音のめやす, 説明, 例（|区切り、強調したい部分は[ ]）
+const RULES=`短い母音|a|ア（エとアの間）|口を横に開いて短く。|c[a]t|h[a]t|m[a]p|b[a]g|c[a]p
+短い母音|e|エ|短く「エ」。|b[e]d|p[e]n|r[e]d|t[e]n|n[e]t
+短い母音|i|イ（エに近い）|力をぬいて短く。|p[i]g|s[i]t|b[i]g|f[i]sh|s[i]x
+短い母音|o|ア（口を縦に）|口を縦に大きく開けて。|h[o]t|d[o]g|b[o]x|t[o]p|p[o]t
+短い母音|u|ア（あいまい）|口を軽く開けて短く。|c[u]p|s[u]n|b[u]s|r[u]n|d[u]ck
+サイレントe|a_e|エイ|最後の e は読まず、前の母音を「名前」で読む。|c[a]p[e]|m[a]k[e]|n[a]m[e]|c[a]k[e]|g[a]m[e]
+サイレントe|i_e|アイ|最後の e は読まない。|b[i]k[e]|t[i]m[e]|f[i]v[e]|l[i]k[e]|k[i]t[e]
+サイレントe|o_e|オウ|最後の e は読まない。|h[o]m[e]|n[o]s[e]|r[o]s[e]|h[o]p[e]|b[o]n[e]
+サイレントe|u_e|ユー／ウー|最後の e は読まない。|c[u]t[e]|t[u]b[e]|J[u]n[e]|m[u]l[e]|fl[u]t[e]
+2文字で1つの音|sh|シュ|「静かに」のシー。くちびるを丸く。|[sh]ip|[sh]op|fi[sh]|[sh]e|wa[sh]
+2文字で1つの音|ch|チ|「チ」と短く。|[ch]air|[ch]ick|lun[ch]|mu[ch]|tea[ch]
+2文字で1つの音|th|ス／ズ（舌を歯の間に）|舌の先を上の歯に軽くつけて息を出す。|[th]ink|[th]ree|ba[th]|[th]is|mo[th]er
+2文字で1つの音|ph|フ|f と同じ音。|[ph]one|[ph]oto|gra[ph]|al[ph]abet|ele[ph]ant
+2文字で1つの音|wh|ウ（ワ行）|w とほぼ同じ音。|[wh]at|[wh]en|[wh]ite|[wh]ale|[wh]y
+2文字で1つの音|ck|ク|短い母音のあとの k の音。|du[ck]|ba[ck]|so[ck]|ki[ck]|clo[ck]
+2文字で1つの音|ng|ン（グは言わない）|鼻にぬける「ン」。|ki[ng]|si[ng]|so[ng]|lo[ng]|spri[ng]
+母音のチーム|ai / ay|エイ|2つの母音が並ぶと、前の母音を「名前」で読む。|r[ai]n|tr[ai]n|p[ai]nt|d[ay]|pl[ay]
+母音のチーム|ee / ea|イー|長く「イー」。|s[ee]|tr[ee]|f[ee]t|t[ea]|s[ea]
+母音のチーム|oa / ow|オウ|「オー」ではなく「オウ」。|b[oa]t|r[oa]d|c[oa]t|sn[ow]|gr[ow]
+母音のチーム|oo|ウー／ウ|長い「ウー」と短い「ウ」がある。|m[oo]n|f[oo]d|z[oo]|b[oo]k|l[oo]k
+母音のチーム|ou / ow|アウ|「アウ」と口を動かす。|h[ou]se|m[ou]se|[ou]t|c[ow]|d[ow]n
+r のつく母音|ar|アー（舌を丸める）|口を大きく開けて、最後に舌を丸める。|c[ar]|st[ar]|p[ar]k|f[ar]m|c[ar]d
+r のつく母音|er / ir / ur|アー（あいまい）|3つとも同じ音。口をあまり開けない。|h[er]|teach[er]|b[ir]d|g[ir]l|n[ur]se
+r のつく母音|or|オー（舌を丸める）|「オー」と言いながら舌を丸める。|f[or]k|h[or]se|sp[or]t|sh[or]t|c[or]n`.split('\n').map((l,i)=>{const a=l.split('|');return {i,g:a[0],p:a[1],s:a[2],d:a[3],ex:a.slice(4)}});
+const plain=w=>w.replace(/[\[\]]/g,'');const hl=w=>esc(w).replace(/\[(.+?)\]/g,'<b>$1</b>');
+// 聞き分けのペア
+const PAIRS=[['light','right'],['lice','rice'],['load','road'],['play','pray'],['glass','grass'],['collect','correct'],['berry','very'],['boat','vote'],['best','vest'],['sink','think'],['sing','thing'],['mouse','mouth'],['ship','sheep'],['sit','seat'],['live','leave'],['hat','hot'],['cap','cup'],['bag','bug'],['cap','cape'],['hop','hope'],['fan','van'],['see','she'],['sea','she'],['walk','work'],['first','fast'],['hard','heard']];
+const CVC={on:['b','c','d','f','h','j','l','m','n','p','r','s','t','w','sh','ch','th'],v:['a','e','i','o','u'],co:['b','d','g','n','p','t','x','ck','sh','ch','ng','ll','ss']};
+const REAL=new Set('bad bag ban bat bed beg bet bib bid big bin bit bob bog bop bud bug bun bus but cab can cap cat cob cod cog cop cot cub cud cup cut dad den dig dim din dip dog don dot dub dug fab fad fan fat fed fib fig fin fit fix fog fox fun fur gap gas get gig gin god got gum gun gut had ham hat hen hid him hip hit hob hog hop hot hub hug hum hut jab jam jet jib jig job jog jot jug jut lab lad lap led leg let lid lip lit lob log lot lug mad man map mat men met mix mob mom mop mud mug nab nag nap net nib nip nod not nub nun nut pad pan pat peg pen pet pig pin pit pod pop pot pub pug pun pup put rag ram ran rap rat red rib rid rig rim rip rob rod rot rub rug run rut sad sag sap sat set sip sit six sob sod sop sub sum sun tab tag tan tap ten tin tip top tot tub tug wag web wed wet wig win wit wok won box fax mix six wax tax fix back deck kick lock luck neck pick rock sock suck tuck duck sack lick hack shed ship shop shot shut chat chin chip chop chug that then thin this thud bang hang rang sang king ring sing wing long song bell dell fell hell sell tell well will bill fill hill pill till doll dull full pull mass less mess miss boss fuss moss pass bash cash dash fish gush hush lash mash mush rash rush wish dish much rich such bunch lunch math path bath moth'.split(' '));
+function defaults(){return {v:1,tab:'abc',rate:.8,on:'c',vv:'a',co:'t',qs:{ok:0,n:0},mode:'spell'}}
+let S=defaults();try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.v===1)S={...defaults(),...j}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function speak(t,rate){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=rate||S.rate;const v=speechSynthesis.getVoices().find(v=>v.lang.replace('_','-').startsWith('en-US'));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){toast('この端末では読み上げできません')}}
+// ===== 画面 =====
+function vAbc(){$('#main').innerHTML=`<div class="card"><p class="small">文字をタップ：文字の<b>名前</b>（エイ、ビー…）と、例の単語を読み上げます。フォニックスでは、文字の<b>音</b>（下のカタカナはめやす）で読みます。</p><div class="alpha">${LET.map(([l,s,w,e])=>`<button data-let="${l}"><span class="L">${l.toUpperCase()}${l}</span><span style="font-size:22px">${e}</span><span class="s">音：${s}</span><span class="small">${w}</span></button>`).join('')}</div></div>
+ <div class="card small">ポイント：c と k、x の音／a は「エイ」（名前）と「ア」（音）がある／英語の子音は母音をつけずに短く（b は「ブ」ではなく「ブッ」）。速さ <input type="range" id="rate" min=".4" max="1.1" step=".1" value="${S.rate}"> <b>${S.rate}</b></div>`}
+function vRules(){const groups=[...new Set(RULES.map(r=>r.g))];$('#main').innerHTML=groups.map(g=>`<div class="card"><h2 style="margin-top:0">${g}</h2><div class="rules">${RULES.filter(r=>r.g===g).map(r=>`<div class="rule"><h3><span class="pat">${esc(r.p)}</span><span>${esc(r.s)}</span></h3><div class="small muted">${esc(r.d)}</div><div class="words" style="margin-top:6px">${r.ex.map(w=>`<button data-say="${esc(plain(w))}">${hl(w)}</button>`).join('')}</div><button class="btn sm ghost" data-sayall="${r.i}" style="margin-top:6px">▶ ぜんぶ読む</button></div>`).join('')}</div></div>`).join('')}
+function vBuild(){const w=S.on+S.vv+S.co;const real=REAL.has(w);
+ $('#main').innerHTML=`<div class="card"><p class="small">はじめ・母音・おわりの文字を選んで単語をつくり、音をつなげて読もう（ゆっくり → ふつう）。</p><div class="build"><div class="col"><b>はじめ</b>${CVC.on.map(c=>`<button class="btn ${S.on===c?'on':''}" data-b="on" data-c="${c}">${c}</button>`).join('')}</div><div class="col"><b>母音</b>${CVC.v.map(c=>`<button class="btn ${S.vv===c?'on':''}" data-b="vv" data-c="${c}" style="background:${S.vv===c?'':'#fdf2f8'}">${c}</button>`).join('')}</div><div class="col"><b>おわり</b>${CVC.co.map(c=>`<button class="btn ${S.co===c?'on':''}" data-b="co" data-c="${c}">${c}</button>`).join('')}</div>
+ <div style="flex:1;min-width:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px"><div class="made"><span style="color:#2563eb">${esc(S.on)}</span><span style="color:var(--a)">${esc(S.vv)}</span><span style="color:#16a34a">${esc(S.co)}</span></div><div>${real?'<span class="badge" style="background:#dcfce7;color:#166534">本当にある単語</span>':'<span class="badge">練習用の単語（意味はない）</span>'}</div><div class="row"><button class="btn" data-act="slow">🐢 ゆっくり</button><button class="btn main" data-act="say">🔊 ふつう</button><button class="btn ghost" data-act="rand">🎲 本当の単語をランダム</button></div><div class="small muted">短い母音のきまり：子音＋母音＋子音（CVC）の母音は短く読む。最後に e をつけると？ → <button class="btn sm" data-act="magic">${esc(S.on+S.vv+(S.co.length===1&&!'xck'.includes(S.co)?S.co+'e':S.co))}</button></div></div></div></div>`}
+let Q=null;
+function newQ(){const m=S.mode;if(m==='pair'){const p=PAIRS[Math.floor(Math.random()*PAIRS.length)];const k=Math.random()<.5?0:1;Q={m,ans:p[k],opts:[...p].sort(()=>Math.random()-.5),done:null}}
+ else{const r=RULES[Math.floor(Math.random()*RULES.length)];const w=r.ex[Math.floor(Math.random()*r.ex.length)];const same=RULES.filter(x=>x.g===r.g&&x!==r).sort(()=>Math.random()-.5).slice(0,3);Q={m,word:plain(w),ans:r.p,opts:[r.p,...same.map(x=>x.p)].sort(()=>Math.random()-.5),done:null,hint:hl(w)}}setTimeout(()=>speak(Q.m==='pair'?Q.ans:Q.word),250)}
+function vQuiz(){if(!Q||Q.m!==S.mode)newQ();$('#main').innerHTML=`<div class="card"><div class="row"><div class="seg"><button class="${S.mode==='spell'?'on':''}" data-mode="spell">どのつづりの音？</button><button class="${S.mode==='pair'?'on':''}" data-mode="pair">聞き分け（L/R など）</button></div><span class="sep"></span><span class="badge">${S.qs.ok} / ${S.qs.n} 正解</span></div>
+ <div style="text-align:center;margin:16px 0"><button class="btn main" data-act="again" style="font-size:28px;padding:14px 30px">🔊 聞く</button><button class="btn ghost" data-act="againSlow">🐢</button><div class="small muted" style="margin-top:6px">${S.mode==='pair'?'聞こえたのはどっち？':'聞こえた単語には、どのつづりの音が入っている？'}</div></div>
+ <div class="opts">${Q.opts.map(o=>`<button class="btn ${Q.done!=null?(o===Q.ans?'main':o===Q.done?'warn':''):''}" data-qa="${esc(o)}" ${Q.done!=null?'disabled':''}>${esc(o)}</button>`).join('')}</div>
+ ${Q.done!=null?`<div style="text-align:center;margin-top:12px;font-size:20px">${Q.done===Q.ans?'<b style="color:#16a34a">○ 正解！</b>':'<b style="color:#dc2626">× 正解は '+esc(Q.ans)+'</b>'}　${Q.m==='spell'?`単語は <b style="font-size:26px">${Q.hint}</b>`:''}<div class="row" style="justify-content:center;margin-top:8px">${Q.m==='pair'?Q.opts.map(o=>`<button class="btn sm" data-say="${esc(o)}">🔊 ${esc(o)}</button>`).join(''):''}<button class="btn main" data-act="nextQ">つぎへ</button></div></div>`:''}</div>`}
+function render(){$('#tabs').innerHTML=[['abc','アルファベットの音'],['rules','つづりと音のきまり'],['build','つなげて読む'],['quiz','聞き分けクイズ']].map(([k,n])=>`<button class="${S.tab===k?'on':''}" data-tab="${k}">${n}</button>`).join('');({abc:vAbc,rules:vRules,build:vBuild,quiz:vQuiz})[S.tab]()}
+const ACT={say(){speak(S.on+S.vv+S.co)},slow(){const w=S.on+S.vv+S.co;speak(w,.35)},rand(){const L=[...REAL].filter(w=>w.length<=5);const w=L[Math.floor(Math.random()*L.length)];const m=w.match(/^(sh|ch|th|[a-z])([aeiou])(.+)$/);if(m&&CVC.co.includes(m[3])&&CVC.on.includes(m[1])){S.on=m[1];S.vv=m[2];S.co=m[3];save();render();speak(w)}else ACT.rand()},
+ magic(e){const w=S.on+S.vv+(S.co.length===1&&!'x'.includes(S.co)?S.co+'e':S.co);speak(w)},again(){speak(Q.m==='pair'?Q.ans:Q.word)},againSlow(){speak(Q.m==='pair'?Q.ans:Q.word,.45)},nextQ(){newQ();render()}};
+document.addEventListener('click',e=>{const t=e.target;let el;
+ if(el=t.closest('[data-tab]')){S.tab=el.dataset.tab;save();render();return}
+ if(el=t.closest('[data-let]')){const L=LET.find(x=>x[0]===el.dataset.let);speak(L[0].toUpperCase()+'. '+L[2]);return}
+ if(el=t.closest('[data-say]')){speak(el.dataset.say);return}
+ if(el=t.closest('[data-sayall]')){const r=RULES[+el.dataset.sayall];speak(r.ex.map(plain).join('. '));return}
+ if(el=t.closest('[data-b]')){S[el.dataset.b]=el.dataset.c;save();render();speak(S.on+S.vv+S.co);return}
+ if(el=t.closest('[data-mode]')){S.mode=el.dataset.mode;Q=null;save();render();return}
+ if(el=t.closest('[data-qa]')){if(Q.done!=null)return;Q.done=el.dataset.qa;S.qs.n++;if(Q.done===Q.ans)S.qs.ok++;save();render();return}
+ if(el=t.closest('[data-act]'))ACT[el.dataset.act]?.()});
+document.addEventListener('input',e=>{if(e.target.id==='rate'){S.rate=+e.target.value;save();e.target.nextElementSibling.textContent=S.rate}});
+render();registerSW();
+
+/* バックアップ（このアプリのデータだけを書き出し・読みこみ） */
+(function(){const ft=document.querySelector('footer');if(!ft||ft.querySelector('.bk-btn'))return;
+const seg=location.pathname.split('/').filter(s=>s&&!/\.html?$/.test(s));const slug=decodeURIComponent(seg[seg.length-1]||'app');
+const mine=k=>k===slug||k.startsWith(slug+'.')||k.startsWith(slug+'-')||k.startsWith(slug+'_');
+const b=document.createElement('button');b.className='btn sm ghost bk-btn';b.textContent='💾 バックアップ';b.style.marginLeft='6px';ft.appendChild(b);
+b.onclick=async()=>{const keys=Object.keys(localStorage).filter(mine);const r=await dialogOpen('バックアップ',`<p>この端末に保存されている「${esc(document.title.split('｜')[0])}」のデータを、ファイルに書き出したり、書き出したファイルからもどしたりできます。</p><p class="small muted">いま保存されているデータ：${keys.length}件。写真など一部のアプリの画像は入りません。</p>`,[['とじる','ghost',0],['ファイルからもどす','',2],['書き出す','main',1]]);
+ if(r.v===1){const data={};keys.forEach(k=>data[k]=localStorage.getItem(k));const d=new Date();download(`${slug}_バックアップ_${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}.json`,JSON.stringify({app:slug,at:d.toISOString(),data}))}
+ if(r.v===2){const f=await pickFile('.json,application/json');if(!f)return;let o;try{o=JSON.parse(f.text)}catch(e){toast('読みこめないファイルです');return}if(!o||!o.data||(o.app&&o.app!==slug)){toast('このアプリのバックアップではありません');return}if(!await confirmBox('いまのデータをバックアップの内容に置きかえます。よろしいですか？','もどす'))return;Object.keys(localStorage).filter(mine).forEach(k=>localStorage.removeItem(k));Object.entries(o.data).forEach(([k,v])=>{if(mine(k))localStorage.setItem(k,v)});location.reload()}}})();
+</script>
+<script>/*ZM ぞえもんのマーク*/(function(){if(document.querySelector('.zm-badge,.zm-foot'))return;const I='data:image/webp;base64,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';const st=document.createElement('style');st.textContent='.zm-badge{margin-left:auto;display:inline-flex;align-items:center;gap:6px;padding:2px 10px 2px 2px;border:1px solid #e7e5e4;border-radius:999px;background:#fff;color:#57534e;font-size:12px;font-weight:700;white-space:nowrap;line-height:1}.zm-badge img{width:28px;height:28px;border-radius:50%;border:1px solid #d6d3d1;display:block}.zm-foot{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:12px;color:#78716c}.zm-foot img{width:22px;height:22px;border-radius:50%;border:1px solid #d6d3d1;display:block}@media print{.zm-badge,.zm-foot{display:none!important}}';document.head.appendChild(st);const h=document.querySelector('header.top');if(h){const b=document.createElement('span');b.className='zm-badge';b.title='ぞえもんの先生アプリ';b.innerHTML='<img src="'+I+'" alt="ぞえもん">ぞえもん';h.appendChild(b)}const f=document.querySelector('footer');if(f){const d=document.createElement('div');d.className='zm-foot';d.innerHTML='<img src="'+I+'" alt=""><span>ぞえもんの先生アプリ　© 2026 zoemon-lab</span>';f.appendChild(d)}})();/*/ZM*/</script>
+</body>
+</html>
